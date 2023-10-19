@@ -1,3 +1,3 @@
 # Welcome to the MGFdissect wiki!
 
-![](https://imgur.com/99MAJCM)
+![](https://ibb.co/GRS5ZnR)
