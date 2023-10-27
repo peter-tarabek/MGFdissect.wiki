@@ -12,9 +12,9 @@ Identification of unknown compounds in various mixtures, such as environmental s
     
 3. In branch_C (on top of what is done in branch_B) the number of items in each group is always reduced to only 1 representative, the most intense one (based on the sum of MS line intensities). This is useful when in the post-processing the extracted ion chromatogram (EIC) sample peaks are always checked against the blank.  
   
-4. In branch_D the same happens as in branch_C but compounds are searched in a SQLite .db instead of a .csv file type database. This is the preferred way since the merging of other results can be achieved within the sqlite environment as well *(more on that later...)*  
+4. In branch_D the same happens as in branch_C but compounds are searched in a SQLite .db instead of a .csv file type database. This is the preferred way since the merging of other results can be achieved within the sqlite environment as well (see the *context* [section on SQLite](https://github.com/peter-tarabek/MGFdissect/wiki/A-little-bit-of-context#using-sqlite-compound-database))  
   
-5. Branch_E does the same as branch_D but also puts a tag at the beginning of the record line based on non-/presence in blanks *(more on that later...)* 
+5. Branch_E does the same as branch_D but also puts a tag at the beginning of the record line based on non-/presence in blanks (see the *context* [section on SQLite](https://github.com/peter-tarabek/MGFdissect/wiki/A-little-bit-of-context#using-sqlite-compound-database)) 
   
 
 <img src="https://github.com/peter-tarabek/MGFdissect/assets/147313930/4151f163-9a16-4d71-9442-1999f0834040" alt="mgf-merge" width="1000" align="middle"/>  
