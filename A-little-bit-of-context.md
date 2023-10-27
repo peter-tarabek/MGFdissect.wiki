@@ -1,4 +1,4 @@
-# MGFdissect - when should it be used?  
+# MGFdissect - how should it be used?  
 MGFdissect is by no means a standalone software tool. It can only be used in combination with other programs. The minimum requirements are a program for generating/exporting of the original individual (sample) chromatogram MGF files (e.g. from a data dependent MS acquisition like AutoMS) and a program for reading and evaluation of MGF files (e.g., the NIST's [MS Search](https://chemdata.nist.gov/dokuwiki/doku.php?id=chemdata:nistlibs&redirect=1)). It makes sense to use MGFdissect when the analyst has to process and analyze a batch of similar samples with a plenty of substances occurring in at least 2 of all the samples in the batch. In that case, MGFdissect can find and group together the features with equal (within a tolerance window) parent ion m/z values and retention times.   
   
 # Workflow  
