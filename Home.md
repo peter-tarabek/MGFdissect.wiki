@@ -17,6 +17,8 @@ Identification of unknown compounds in various mixtures, such as environmental s
 5. Branch_E does the same as branch_D but also puts a tag at the beginning of the record line based on non-/presence in blanks (see the *context* [section on SQLite](https://github.com/peter-tarabek/MGFdissect/wiki/A-little-bit-of-context#using-sqlite-compound-database)) 
   
 
-<img src="https://github.com/peter-tarabek/MGFdissect/assets/147313930/4151f163-9a16-4d71-9442-1999f0834040" alt="mgf-merge" width="1000" align="middle"/>  
+<img src="https://github.com/peter-tarabek/MGFdissect/assets/147313930/4151f163-9a16-4d71-9442-1999f0834040" alt="mgf-merge" width="1000" align="middle"/>    
+  
+Proceed to [A little bit of context](https://github.com/peter-tarabek/MGFdissect/wiki/A-little-bit-of-context)
   
 
