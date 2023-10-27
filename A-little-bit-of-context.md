@@ -7,7 +7,21 @@ MGFdissect is by no means a standalone software tool. It can only be used in com
 3. Follow the instructions:
     - Choose the database file (optional from branch_B upwards)
     - Select the individual mgf files from your directory system with a multiple file select (using either Shift + 'left mouse button' or Ctrl + 'left mouse button')
-    - Choose the tolerance windows for m/z in ppm and RT in seconds. A value is accepted in the group if the difference between 2 consecutive values is max 1/2 of the tolerance window. For example, if the retention time tolerance window is 40 s and a certain feature has RT 350 s in sample_1 and RT 371 s in sample_2, this feature from sample_2 would be excluded from the feature group (and would have it's own group or be added to a different group with matching m/z and RT values - based on the tolerance window rules again).
+    - Choose the tolerance windows for m/z in ppm and RT in seconds. A value is accepted in the group if the difference between 2 consecutive values is max 1/2 of the tolerance window. For example, if the retention time tolerance window is 40 s and a certain feature has RT 350 s in sample_1 and RT 371 s in sample_2, this feature from sample_2 would be excluded from the feature group (and would have its own group or be added to a different group with matching m/z and RT values - based on the tolerance window rules again).
 4. Wait until the script finishes - the resulting merged file is automatically saved in the same directory as the original individual .mgfs
 5. Import the resulting merged mgf into the library search program  
+  
+# Using SQLite compound database  
+Combining results from various identification platforms or approaches into one consistent dataset can be a major bottleneck in streamlining the process of compound identification. Even though, still requiring quite a bit of manual data insertion, the use of a SQLite database can be a huge time and headache saver. By the use of SQL rules, queries and scripts one can achieve more complex tasks regarding data treatment in less time. Following factors come into play when considering combination and curation of identification results:
+- some but not all compounds ionize in both positive and negative modes
+- different platforms/programs and their associated databases use different names for the same substance, even matching through CAS numbers does not work always  
+- identification results from samples always have to be compared against the blank   
+  
+  
+In the repo for branches D and E there is a sample SQLite database included (`nts_db.db`). Within this database there are 3 tables: base, ions and res1.
+- table "base" contains data on various compounds including names, most abundant ion types, RT (method dependent), masses, CAS numbers, various types of identifiers and even structures and usage data etc.
+- table "ions" is a restructured "base" table in such a way so that it can be used for automated annotation of mgf items by compound name and in blank non-/presence tags
+- table "res1" can be used for the actual result combining by e.g. marking the presence in a sample or blank by 1 and non-presence by 0 (or _NULL_ if it is a sample)  
+  
+The repo contains also 2 sqlite example scripts. `CREATE res1_for_results_processing.sql` is intended for the creation of a new res1 table from an up-to-date base table and the script `update_blank.sql` can be used as a tool to transfer the data on non-/presence of compounds in blanks from the res1 table to ions table for later use within MGFdissect (branch_E).
 
