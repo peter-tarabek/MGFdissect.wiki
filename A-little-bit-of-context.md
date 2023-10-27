@@ -11,6 +11,9 @@ MGFdissect is by no means a standalone software tool. It can only be used in com
 4. Wait until the script finishes - the resulting merged file is automatically saved in the same directory as the original individual .mgfs
 5. Import the resulting merged mgf into the library search program  
   
+# Using CSV compound database  
+In the repo for branches B and C there is an example .csv database included (`mzmine_custom_db_POS.csv` and `mzmine_custom_db_NEG.csv`). The data on retention times need to be updated by the user before it can be used for automated mgf item annotation by MGFdissect (branches B and C). 
+  
 # Using SQLite compound database  
 Combining results from various identification platforms or approaches into one consistent dataset can be a major bottleneck in streamlining the process of compound identification. Even though, still requiring quite a bit of manual data insertion, the use of a SQLite database can be a huge time and headache saver. By the use of SQL rules, queries and scripts one can achieve more complex tasks regarding data treatment in less time. Following factors come into play when considering combination and curation of identification results:
 - some but not all compounds ionize in both positive and negative modes
