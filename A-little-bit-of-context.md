@@ -5,7 +5,7 @@ MGFdissect is by no means a standalone software tool. It can only be used in com
 1. Export your MS chromatograms from within e.g. the MS vendor's qualitative data processing software to .mgf file format.
 2. Open R (RGui/RStudio) and run the script `mgf-diss.R` (any branch)
 3. Follow the prompts:
-    - Choose the database file (optional from branch_B upwards)
+    - Choose the database file (from branch_B upwards)
     - Select the individual mgf files from your directory system with a multiple file select (using either Shift + 'left mouse button' or Ctrl + 'left mouse button')
     - Choose the tolerance windows for m/z in ppm and RT in seconds. A value is accepted in the group if the difference between 2 consecutive values is max 1/2 of the tolerance window. For example, if the retention time tolerance window is 40 s and a certain feature has RT 350 s in sample_1 and RT 371 s in sample_2, this feature from sample_2 would be excluded from the feature group (and would have its own group or be added to a different group with matching m/z and RT values - based on the tolerance window rules again).
 4. Wait until the script finishes - the resulting merged file is automatically saved in the same directory as the original individual .mgfs
