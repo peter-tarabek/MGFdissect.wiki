@@ -18,6 +18,7 @@ In the repo for branches B and C there is an example .csv database included (`mz
 Combining results from various identification platforms or approaches into one consistent dataset can be a major bottleneck in streamlining the process of compound identification. Even though, still requiring quite a bit of manual data insertion, the use of a SQLite database can be a huge time and headache saver. By the use of SQL rules, queries and scripts one can achieve more complex tasks regarding data treatment in less time. Following factors come into play when considering combination and curation of identification results:
 - some but not all compounds ionize in both positive and negative modes
 - different platforms/programs and their associated databases use different names for the same substance, even matching through CAS numbers does not always work    
+- suggested match lists from automated library identification workflows should always be reviewed by an experienced analyst because even the best sets of processing method parameters will deliver false positives
 - identification results from samples always have to be compared against the blank   
     
 In the repo for branches D and E there is a sample SQLite database included (`nts_db.db`). Within this database there are 3 tables: base, ions and res1.
